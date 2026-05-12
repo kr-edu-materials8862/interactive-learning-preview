@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>V-게 하다 자료 목록</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            color: #172033;
+            background: #f7f9fc;
+            font-family: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+        }
+
+        .topbar {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            padding: 12px 18px;
+            border-bottom: 1px solid #d8e0ea;
+            background: #ffffff;
+        }
+
+        .topbar a {
+            color: #2457c5;
+            font-size: 13px;
+            font-weight: 800;
+            text-decoration: none;
+        }
+
+        main {
+            width: min(860px, calc(100% - 32px));
+            margin: 0 auto;
+            padding: 30px 0 44px;
+        }
+
+        h1 {
+            margin: 0 0 10px;
+            font-size: clamp(28px, 5vw, 44px);
+            line-height: 1.1;
+            letter-spacing: 0;
+        }
+
+        p {
+            margin: 0 0 22px;
+            color: #5f6c80;
+            line-height: 1.7;
+        }
+
+        .list {
+            display: grid;
+            gap: 12px;
+        }
+
+        .item {
+            display: grid;
+            grid-template-columns: 118px 1fr;
+            gap: 16px;
+            align-items: center;
+            padding: 14px;
+            border: 1px solid #d8e0ea;
+            border-radius: 8px;
+            background: #ffffff;
+            color: inherit;
+            text-decoration: none;
+            box-shadow: 0 10px 22px rgba(15, 23, 42, 0.05);
+        }
+
+        .item:focus-visible,
+        .item:hover {
+            outline: 3px solid rgba(36, 87, 197, 0.18);
+            border-color: rgba(36, 87, 197, 0.45);
+        }
+
+        .item img {
+            width: 118px;
+            height: 90px;
+            object-fit: contain;
+            border-radius: 6px;
+            background: #eef3f9;
+        }
+
+        h2 {
+            margin: 0 0 6px;
+            font-size: 20px;
+            letter-spacing: 0;
+        }
+
+        .item span {
+            color: #5f6c80;
+            font-size: 14px;
+            line-height: 1.55;
+        }
+
+        @media (max-width: 560px) {
+            .item {
+                grid-template-columns: 1fr;
+            }
+
+            .item img {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="topbar" aria-label="상단 이동">
+        <a href="../index.html">메인</a>
+    </nav>
+    <main>
+        <h1>V-게 하다 자료 목록</h1>
+        <p>논문 본문에 언급된 본교재와 두 보조교재만 모은 체험용 목록입니다.</p>
+
+        <div class="list">
+            <a class="item" href="v-ge-hada.html">
+                <img src="../assets/c15/grammar/v-ge-hada-model-ko.svg" alt="V-게 하다 문장 흐름 그림" />
+                <div>
+                    <h2>본교재: V-게 하다 문법 자료</h2>
+                    <span>뜻, 형태 결합, 쓰임 예, 기본 연습</span>
+                </div>
+            </a>
+            <a class="item" href="grammar1-ge-hada-game-improved.html">
+                <img src="../assets/c15/grammar/images/ge-hada-cast/self_main_01.webp" alt="드래그 활동 인물 캐릭터" />
+                <div>
+                    <h2>보조교재 1 드래그 활동</h2>
+                    <span>신체-운동 경로로 지시자와 행위자 관계 구성</span>
+                </div>
+            </a>
+            <a class="item" href="grammar1-ge-hada-emergency-game.html">
+                <img src="../assets/c15/grammar/images/ge-hada-cast-bad/friend_female_01_bad.webp" alt="응급 상황 활동 인물 캐릭터" />
+                <div>
+                    <h2>보조교재 2 응급 상황 활동</h2>
+                    <span>맥락-화용 경로에서 빠른 지시와 판단 연습</span>
+                </div>
+            </a>
+        </div>
+    </main>
+</body>
+</html>
